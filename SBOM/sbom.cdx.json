@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://networkx.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-networkx",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-networkx"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5d561233bdb175e924c0a89ecc94c0860814ed3379e47a28bcb7a8065dcd28d0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9f07b8e2e40b01868a4647f94137f4d3bea0717febefa9a2b36d5f039c7de47d"
+        }
+      ],
+      "purl": "pkg:rpm/python3-networkx@3.5-1",
+      "type": "library",
+      "version": "3.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7b74b3004c2b49f6e871265c99f79e8dd726fec47dc733f5a31596cc1995e66c"
+        }
+      ],
+      "name": "networkx-3.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/networkx/networkx/archive/refs/tags/networkx-3.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "networkx-3.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "networkx",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-networkx"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-networkx"
+        }
+      ],
+      "purl": "pkg:pypi/networkx@3.5",
+      "type": "library",
+      "version": "3.5"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://networkx.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-networkx",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-networkx"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5d561233bdb175e924c0a89ecc94c0860814ed3379e47a28bcb7a8065dcd28d0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9f07b8e2e40b01868a4647f94137f4d3bea0717febefa9a2b36d5f039c7de47d"
+        }
+      ],
+      "purl": "pkg:rpm/python3-networkx@3.5-1",
+      "type": "library",
+      "version": "3.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

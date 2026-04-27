@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:networkx:networkx:*:*:*:*:*:*:*:*",
+      "reason": "github networkx/networkx"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-networkx:python3-networkx:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-pip",
+      "python3-pytest",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/networkx@3.5",
+    "purl_rpm": "pkg:rpm/python3-networkx@3.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "networkx",
+      "version": "3.5"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9f07b8e2e40b01868a4647f94137f4d3bea0717febefa9a2b36d5f039c7de47d",
+  "metadata_format": 2,
+  "package_dir": "python3-networkx",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-networkx.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "networkx-3.5.tar.gz",
+        "gost12": "c133e976ac0f6c87c66cb5088945d7ad28ac2bcc481e72e28ca14a64cd835f7d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "networkx-3.5.tar.gz",
+        "remote_url": "https://github.com/networkx/networkx/archive/refs/tags/networkx-3.5.tar.gz",
+        "sha256": "7b74b3004c2b49f6e871265c99f79e8dd726fec47dc733f5a31596cc1995e66c",
+        "size": 2608582,
+        "token": "https://github.com/networkx/networkx/archive/refs/tags/networkx-3.5.tar.gz",
+        "wanted": "networkx-3.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.5-1",
+    "gost12": "9762011aedee52b119ccec51d88042910617b0b04aeafdee1426c24328e0a38c",
+    "license": "BSD-3-Clause",
+    "name_tag": "python3-networkx",
+    "preprocessed_sha256": "80c20aa008e2399b93b1c5ed7d2e9c0fe649c6f00c143b44ce756758c368759c",
+    "release": "1",
+    "sha256": "5d561233bdb175e924c0a89ecc94c0860814ed3379e47a28bcb7a8065dcd28d0",
+    "summary": "Library for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks",
+    "url": "https://networkx.org",
+    "version": "3.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "networkx/networkx"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "networkx.org"
+    ]
+  }
+}

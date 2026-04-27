@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "networkx-3.5.tar.gz",
+      "gost12": "c133e976ac0f6c87c66cb5088945d7ad28ac2bcc481e72e28ca14a64cd835f7d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "networkx-3.5.tar.gz",
+      "remote_url": "https://github.com/networkx/networkx/archive/refs/tags/networkx-3.5.tar.gz",
+      "sha256": "7b74b3004c2b49f6e871265c99f79e8dd726fec47dc733f5a31596cc1995e66c",
+      "size": 2608582,
+      "token": "https://github.com/networkx/networkx/archive/refs/tags/networkx-3.5.tar.gz",
+      "wanted": "networkx-3.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-networkx",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.5-1",
+    "name": "python3-networkx",
+    "release": "1",
+    "version": "3.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-networkx.spec",
+    "gost12": "9762011aedee52b119ccec51d88042910617b0b04aeafdee1426c24328e0a38c",
+    "preprocessed_sha256": "80c20aa008e2399b93b1c5ed7d2e9c0fe649c6f00c143b44ce756758c368759c",
+    "sha256": "5d561233bdb175e924c0a89ecc94c0860814ed3379e47a28bcb7a8065dcd28d0"
+  }
+}
